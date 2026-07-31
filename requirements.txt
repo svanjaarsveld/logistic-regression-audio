@@ -2,4 +2,5 @@ torch
 numpy
 scikit-learn
 matplotlib
-# torchaudio  # uncomment for the --speech (real Speech Commands) path
+jupyter        # for the walkthrough notebook
+# torchaudio   # uncomment for the --speech (real Speech Commands) path

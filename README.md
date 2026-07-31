@@ -84,5 +84,16 @@ logistic-regression-audio/
 │   ├── features.py        # DSP feature extraction (torch.stft)
 │   ├── data.py            # synthetic generator + Speech Commands loader
 │   └── model.py           # from-scratch logistic regression
+├── notebooks/
+│   └── logistic_regression_audio.ipynb   # narrative walkthrough (imports from src/)
 └── results/               # generated figures
 ```
+
+## Walkthrough notebook
+
+`notebooks/logistic_regression_audio.ipynb` is a narrated walkthrough — it visualises a
+sample clip (waveform + spectrum), shows the feature distributions separating the classes,
+trains the from-scratch model, and interprets the odds ratios, with all figures pre-rendered
+so it reads on GitHub without running. It **imports from `src/`** rather than copying code,
+so the modules stay the single source of truth. Launch it from the `notebooks/` folder
+(`jupyter lab`); the first cell adds the repo root to the path automatically.
